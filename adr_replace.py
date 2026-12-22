@@ -177,7 +177,7 @@ def process(filepath):
 
 
 
-    with open(filepath + ".out.txt", 'w') as file:
+    with open(filepath + ".CLEANED", 'w') as file:
             file.write(data)
 
 
